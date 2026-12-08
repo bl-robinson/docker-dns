@@ -59,6 +59,15 @@ ap3          IN A 10.0.0.37
 sw1          IN A 10.0.0.30
 sw2          IN A 10.0.0.31
 
+kettle-pw           IN A 10.0.1.50
+bedroom-tv-pw       IN A 10.0.1.51
+office-pw2          IN A 10.0.1.52
+lounge-tv-pw        IN A 10.0.1.53
+dryer-pw            IN A 10.0.1.54
+spare-pw            IN A 10.0.1.55
+kitchen-side-pw     IN A 10.0.1.56
+leah-office-pw      IN A 10.0.1.57
+
 garage-pw           IN A 10.0.0.50
 office-pw           IN A 10.0.0.51
 garage-freezer-pw   IN A 10.0.0.52
